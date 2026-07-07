@@ -1,0 +1,13 @@
+/Users/nonanne/mobile/rust-calculator/target/debug/deps/uuid-4403b4a84882da39.d: /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/lib.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/macros.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/builder.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/error.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/non_nil.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/parser.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/fmt.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/timestamp.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/external.rs
+
+/Users/nonanne/mobile/rust-calculator/target/debug/deps/libuuid-4403b4a84882da39.rmeta: /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/lib.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/macros.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/builder.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/error.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/non_nil.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/parser.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/fmt.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/timestamp.rs /Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/external.rs
+
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/lib.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/macros.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/builder.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/error.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/non_nil.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/parser.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/fmt.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/timestamp.rs:
+/Users/nonanne/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uuid-1.23.4/src/external.rs:
